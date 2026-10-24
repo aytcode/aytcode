@@ -51,3 +51,13 @@
 <p align="center">
   <img src="ayt-code-github-banner.gif" alt="AYT CODE" width="90%" />
 </p>
+
+## 🛡️ VirusTotal
+
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F93%20temiz-brightgreen?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/url/364d36f9d5d14504e0705d369da74a5a2b0aed7607c35dfb7508e79abd6dfb64)
+
+Dosyalar [VirusTotal](https://www.virustotal.com) ile tarandı; hiçbir antivirüs motoru tehdit bulmadı.
+
+| Taranan | Sonuç | Tarih | Rapor |
+|---|---|---|---|
+| Kaynak kod (`main.zip`) | **0/93** temiz | 24.10.2026 | [Raporu gör](https://www.virustotal.com/gui/url/364d36f9d5d14504e0705d369da74a5a2b0aed7607c35dfb7508e79abd6dfb64) |
