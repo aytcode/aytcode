@@ -39,7 +39,7 @@ Drop it on a slice to convert, crop or compress. Windows · macOS · Linux.</sam
 </div>
 
 <details>
-<summary></summary>
+<summary align="center"></summary>
 <br>
 
 <p align="center">
