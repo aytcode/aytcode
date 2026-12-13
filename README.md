@@ -15,39 +15,50 @@
 ---
 
 ### 🚀 About Me
-- 🔭 I’m currently building **[Drag + Shift](https://github.com/aytcode/Drag-Shift)** — press Shift while dragging a file and a wheel opens to convert it ([try it live](https://dragshift.pages.dev)).
-- 🤖 Making **[AytAi](https://aytai.com.tr)**, a free Turkish AI assistant.
-- 🌱 Exploring modern frameworks, AI integrations, and distributed backend systems.
-- ⚡ **Fun fact**: Turning coffee into clean code every single day.
-- 💬 Ask me about **React, TypeScript, Next.js, Tailwind CSS, Electron** or software architecture.
+<p align="center">
+  <img src="./cards/about.svg" width="100%" alt="Ali Yiğit Turan — Full-Stack Developer from İstanbul. Building Drag + Shift and AytAi. Interested in modern frameworks, AI integrations and distributed backends. Ask me about React, TypeScript, Next.js, Tailwind CSS, Electron or architecture." />
+</p>
+<p align="center">
+  <a href="https://github.com/aytcode/Drag-Shift"><b>Drag + Shift</b></a> · <a href="https://dragshift.pages.dev">try it live</a> &nbsp;|&nbsp; <a href="https://aytai.com.tr"><b>AytAi</b></a> · <a href="https://aytai.com.tr">start chatting</a>
+</p>
 
 ---
 
 ### 🛠️ Tech Stack & Skills
 <p align="center">
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Next.js-E2E8F0?style=for-the-badge&logo=nextjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-38BDF8?style=for-the-badge&logo=tailwind&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-68A063?style=for-the-badge&logo=nodejs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Rust-B7410E?style=for-the-badge&logo=rust&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%23%20%2F%20.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
-  <img src="https://img.shields.io/badge/AI%20%26%20Gemini-A855F7?style=for-the-badge&logo=google&logoColor=white" />
+  <sub><b>FRONTEND</b></sub><br>
+  <img src="https://img.shields.io/badge/React-161b22?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-161b22?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
+  <img src="https://img.shields.io/badge/TypeScript-161b22?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-161b22?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-161b22?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/HTML5-161b22?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS-161b22?style=for-the-badge&logo=css&logoColor=663399" alt="CSS" />
+</p>
+<p align="center">
+  <sub><b>BACKEND &amp; LANGUAGES</b></sub><br>
+  <img src="https://img.shields.io/badge/Node.js-161b22?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" />
+  <img src="https://img.shields.io/badge/Rust-161b22?style=for-the-badge&logo=rust&logoColor=F74C00" alt="Rust" />
+  <img src="https://img.shields.io/badge/C%23%20%2F%20.NET-161b22?style=for-the-badge&logo=dotnet&logoColor=9B87F5" alt="C# / .NET" />
+  <img src="https://img.shields.io/badge/Docker-161b22?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
+</p>
+<p align="center">
+  <sub><b>DESKTOP · CLOUD · AI</b></sub><br>
+  <img src="https://img.shields.io/badge/Electron-161b22?style=for-the-badge&logo=electron&logoColor=9FEAF9" alt="Electron" />
+  <img src="https://img.shields.io/badge/Cloudflare-161b22?style=for-the-badge&logo=cloudflare&logoColor=F38020" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-161b22?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Git-161b22?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/Gemini-161b22?style=for-the-badge&logo=googlegemini&logoColor=8E75B2" alt="Gemini" />
 </p>
 
 ---
 
 ### 📊 GitHub Statistics
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=aytcode&show_icons=true&hide_rank=true&theme=tokyonight&hide_border=true&bg_color=030712" alt="Ali Yiğit Turan's GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aytcode&layout=compact&theme=tokyonight&hide_border=true&bg_color=030712" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=aytcode&theme=tokyonight&hide_border=true&background=030712" alt="GitHub Streak" />
+  <img src="./cards/stats.svg" width="100%" alt="GitHub stats: stars, commits, pull requests, issues, repositories, followers and top languages" />
+  <img src="./cards/activity.svg" width="100%" alt="Contributions in the last year with current and longest streak" />
+  <br><sub>Drawn from the GitHub API</sub>
 </p>
 
 ---

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="232" viewBox="0 0 850 232" role="img" aria-label="GitHub stats of aytcode">
+<style>
+  text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+  .h { font-size: 17px; font-weight: 600; fill: #7aa2f7; }
+  .lab { font-size: 10.5px; font-weight: 700; letter-spacing: .08em; fill: #7d8590; }
+  .num { font-size: 21px; font-weight: 700; fill: #c0caf5; }
+  .lang { font-size: 13px; font-weight: 600; fill: #c0caf5; }
+  .pct { font-size: 12px; fill: #7d8590; }
+  .up { opacity: 0; animation: up .5s ease-out forwards; }
+  .bar { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: grow .8s cubic-bezier(.2,.9,.3,1) forwards; }
+  @keyframes up { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  @keyframes grow { to { transform: scaleX(1); } }
+  @media (prefers-reduced-motion: reduce) { .up, .bar { animation: none; opacity: 1; transform: none; } }
+</style>
+<rect x=".5" y=".5" width="849" height="231" rx="14" fill="#030712" stroke="#1e293b"/>
+<text x="28" y="40" class="h">Ali Yiğit's GitHub</text>
+<text x="520" y="40" class="h">Top languages</text>
+<g class="up" style="animation-delay:0.10s">
+<rect x="28" y="64" width="138" height="66" rx="10" fill="#0b1120" stroke="#1e293b"/>
+<rect x="42" y="80" width="4" height="34" rx="2" fill="#ff9e64"/>
+<text x="56" y="93" class="lab">STARS</text>
+<text x="56" y="116" class="num">53</text></g><g class="up" style="animation-delay:0.18s">
+<rect x="178" y="64" width="138" height="66" rx="10" fill="#0b1120" stroke="#1e293b"/>
+<rect x="192" y="80" width="4" height="34" rx="2" fill="#9ece6a"/>
+<text x="206" y="93" class="lab">COMMITS · 1Y</text>
+<text x="206" y="116" class="num">88</text></g><g class="up" style="animation-delay:0.26s">
+<rect x="328" y="64" width="138" height="66" rx="10" fill="#0b1120" stroke="#1e293b"/>
+<rect x="342" y="80" width="4" height="34" rx="2" fill="#bb9af7"/>
+<text x="356" y="93" class="lab">PULL REQUESTS</text>
+<text x="356" y="116" class="num">2</text></g><g class="up" style="animation-delay:0.34s">
+<rect x="28" y="142" width="138" height="66" rx="10" fill="#0b1120" stroke="#1e293b"/>
+<rect x="42" y="158" width="4" height="34" rx="2" fill="#f7768e"/>
+<text x="56" y="171" class="lab">ISSUES</text>
+<text x="56" y="194" class="num">1</text></g><g class="up" style="animation-delay:0.42s">
+<rect x="178" y="142" width="138" height="66" rx="10" fill="#0b1120" stroke="#1e293b"/>
+<rect x="192" y="158" width="4" height="34" rx="2" fill="#7dcfff"/>
+<text x="206" y="171" class="lab">PUBLIC REPOS</text>
+<text x="206" y="194" class="num">8</text></g><g class="up" style="animation-delay:0.50s">
+<rect x="328" y="142" width="138" height="66" rx="10" fill="#0b1120" stroke="#1e293b"/>
+<rect x="342" y="158" width="4" height="34" rx="2" fill="#7aa2f7"/>
+<text x="356" y="171" class="lab">FOLLOWERS</text>
+<text x="356" y="194" class="num">20</text></g><g class="up" style="animation-delay:0.30s">
+<circle cx="525" cy="70" r="5" fill="#f1e05a"/>
+<text x="536" y="74" class="lang">JavaScript</text>
+<text x="822" y="74" class="pct" text-anchor="end">33.5%</text>
+<rect x="632" y="66" width="142" height="7" rx="3.5" fill="#1e293b"/>
+<rect class="bar" style="animation-delay:0.40s" x="632" y="66" width="142" height="7" rx="3.5" fill="#f1e05a"/></g><g class="up" style="animation-delay:0.38s">
+<circle cx="525" cy="95" r="5" fill="#7355dd"/>
+<text x="536" y="99" class="lang">C#</text>
+<text x="822" y="99" class="pct" text-anchor="end">20.9%</text>
+<rect x="632" y="91" width="142" height="7" rx="3.5" fill="#1e293b"/>
+<rect class="bar" style="animation-delay:0.48s" x="632" y="91" width="88.31920030496845" height="7" rx="3.5" fill="#7355dd"/></g><g class="up" style="animation-delay:0.46s">
+<circle cx="525" cy="120" r="5" fill="#e34c26"/>
+<text x="536" y="124" class="lang">HTML</text>
+<text x="822" y="124" class="pct" text-anchor="end">16.5%</text>
+<rect x="632" y="116" width="142" height="7" rx="3.5" fill="#1e293b"/>
+<rect class="bar" style="animation-delay:0.56s" x="632" y="116" width="69.71637228740451" height="7" rx="3.5" fill="#e34c26"/></g><g class="up" style="animation-delay:0.54s">
+<circle cx="525" cy="145" r="5" fill="#3572A5"/>
+<text x="536" y="149" class="lang">Python</text>
+<text x="822" y="149" class="pct" text-anchor="end">15.7%</text>
+<rect x="632" y="141" width="142" height="7" rx="3.5" fill="#1e293b"/>
+<rect class="bar" style="animation-delay:0.64s" x="632" y="141" width="66.33262738786055" height="7" rx="3.5" fill="#3572A5"/></g><g class="up" style="animation-delay:0.62s">
+<circle cx="525" cy="170" r="5" fill="#3178c6"/>
+<text x="536" y="174" class="lang">TypeScript</text>
+<text x="822" y="174" class="pct" text-anchor="end">9.3%</text>
+<rect x="632" y="166" width="142" height="7" rx="3.5" fill="#1e293b"/>
+<rect class="bar" style="animation-delay:0.72s" x="632" y="166" width="39.30276589436231" height="7" rx="3.5" fill="#3178c6"/></g><g class="up" style="animation-delay:0.70s">
+<circle cx="525" cy="195" r="5" fill="#663399"/>
+<text x="536" y="199" class="lang">CSS</text>
+<text x="822" y="199" class="pct" text-anchor="end">4.0%</text>
+<rect x="632" y="191" width="142" height="7" rx="3.5" fill="#1e293b"/>
+<rect class="bar" style="animation-delay:0.80s" x="632" y="191" width="16.742294605164698" height="7" rx="3.5" fill="#663399"/></g>
+</svg>
