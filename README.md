@@ -11,18 +11,12 @@
 <samp>Let me introduce myself, I'm Ali Yiğit 'ayt'. I'm a developer from İstanbul who loves every side of software.<br>
 I build desktop tools, web apps and bots — a new idea and a new project every day.</samp>
 
-<br><br>
-
 <samp>• You Should Come By <a href="https://dragshift.pages.dev">Here</a><br>
 • My <a href="https://aytai.com.tr">Website</a></samp>
-
-<br><br>
 
 <a href="https://discord.gg/yazilimhub"><img src="https://img.shields.io/badge/Discord-000000?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 <a href="https://github.com/aytcode"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://aytai.com.tr"><img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-
-<br><br>
 
 <img src="https://count.getloli.com/@aytcode?name=aytcode&theme=moebooru&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" alt="profile views" />
 
