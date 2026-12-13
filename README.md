@@ -12,16 +12,17 @@
 I build desktop tools, web apps and small bots that make everyday computer work faster.<br>
 Every week a new idea, every month a new project.</samp>
 
-<br><br>
+<br>
 
 <samp>• Try <a href="https://dragshift.pages.dev">Drag + Shift</a> right in your browser<br>
-• My <a href="https://elscservice.store">Website</a></samp>
+• Chat with my AI assistant <a href="https://aytai.com.tr">AytAi</a><br>
+• Check out <a href="https://elscservice.store">ELSC</a></samp>
 
 <br><br>
 
 <a href="https://github.com/aytcode"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://discord.gg/yazilimhub"><img src="https://img.shields.io/badge/YazılımHub-000000?style=for-the-badge&logo=discord&logoColor=white" alt="YazılımHub Discord" /></a>
-<a href="https://elscservice.store"><img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+<a href="https://aytai.com.tr"><img src="https://img.shields.io/badge/AytAi-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="AytAi" /></a>
 <a href="https://dragshift.pages.dev"><img src="https://img.shields.io/badge/Live%20Demo-000000?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Drag + Shift live demo" /></a>
 
 <br><br>
@@ -111,7 +112,26 @@ Get a project folder ready to hand over: tidy it, catch leftover template text a
 </tr>
 </table>
 
-<p align="center"><sub>Coming soon: <b>AytAi</b> 👀</sub></p>
+<h2 align="center">On the web</h2>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [AytAi](https://aytai.com.tr)
+A free Turkish AI assistant: chat, write code, solve a question from a photo, prepare a quiz, create images — with sources for up-to-date answers.
+
+**[Start chatting →](https://aytai.com.tr)**
+</td>
+<td width="50%" valign="top">
+
+### [ELSC](https://elscservice.store)
+Picks young people aged 18–26, trains them in a free 20-week programme and places them in paid internships at Turkey's growing tech companies.
+
+**[Visit ELSC →](https://elscservice.store)**
+</td>
+</tr>
+</table>
 
 <h2 align="center">Details</h2>
 
